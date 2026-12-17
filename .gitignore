@@ -1,0 +1,7 @@
+# Este repositorio contiene solo la landing del portafolio.
+# Cada proyecto tiene su propio repositorio.
+stockpro/
+finanzas-api/
+biblioteca-java/
+.idea/
+.vscode/
