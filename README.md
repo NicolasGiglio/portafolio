@@ -1,6 +1,6 @@
 # Portafolio · Nicolas Giglio
 
-Desarrollador Full Stack freelance · Argentina · [nicosgiglio@gmail.com](mailto:nicosgiglio@gmail.com)
+Desarrollador Full Stack freelance · Argentina · [nicosgiglio@gmail.com](mailto:nicosgiglio@gmail.com) · [LinkedIn](https://www.linkedin.com/in/nicolas-giglio)
 
 | Proyecto | Stack | Repositorio |
 |---|---|---|
