@@ -1,18 +1,14 @@
-# Portafolio de proyectos
+# Portafolio · Nicolas Giglio
 
-| Proyecto | Stack | Carpeta |
+Desarrollador Full Stack freelance · Argentina · [nicosgiglio@gmail.com](mailto:nicosgiglio@gmail.com)
+
+| Proyecto | Stack | Repositorio |
 |---|---|---|
-| 📦 **StockPro** — Gestión de inventario | PHP 8, MySQL, JavaScript, Chart.js | [`stockpro/`](stockpro/README.md) |
-| 💸 **Finanzas** — API REST + SPA de gastos | Python, Flask, SQLite, pytest, JavaScript | [`finanzas-api/`](finanzas-api/README.md) |
-| 📚 **BiblioTech** — Gestión de biblioteca (API REST + panel web + consola) | Java 17, Spring Boot, JUnit 5, MockMvc, Swagger | [`biblioteca-java/`](biblioteca-java/README.md) |
+| 📦 **StockPro** — Gestión de inventario | PHP 8, MySQL, JavaScript, Chart.js | [stockpro](https://github.com/NicolasGiglio/stockpro) |
+| 💸 **Finanzas** — API REST + SPA de gastos | Python, Flask, SQLite, pytest, JavaScript | [finanzas-api](https://github.com/NicolasGiglio/finanzas-api) |
+| 📚 **BiblioTech** — Gestión de biblioteca (API REST + panel web + consola) | Java 17, Spring Boot, JUnit 5, MockMvc, Swagger | [bibliotech](https://github.com/NicolasGiglio/bibliotech) |
 
-`index.html` es una página de presentación (landing) que enlaza los tres proyectos.
-Con XAMPP en marcha se ve en `http://localhost/proyectos/`.
+`index.html` es la página de presentación (landing) que enlaza los tres proyectos.
 
-## Para publicarlo
-
-1. Editá en `index.html` tu nombre, email y enlaces de GitHub/LinkedIn.
-2. Subí cada proyecto a su propio repositorio de GitHub (cada uno tiene su README).
-3. Agregá capturas de pantalla en `docs/` de cada proyecto (los README ya las referencian).
-4. Opcional: desplegá StockPro en un hosting PHP (p. ej. InfinityFree) y Finanzas en Render o PythonAnywhere,
-   y publicá la landing en GitHub Pages.
+- **En local (XAMPP):** `http://localhost/proyectos/`. Ahí aparecen también los botones "Ver demo".
+- **Publicada (por ejemplo, en GitHub Pages):** muestra solo "Ver código", porque las demos corren en local.
