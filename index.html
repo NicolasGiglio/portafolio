@@ -54,6 +54,8 @@
         .proyecto ul { padding-left: 1.1rem; color: var(--muted); margin: 0 0 1rem; }
         .proyecto .tags { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: 1.25rem; }
         .links { display: flex; gap: .6rem; flex-wrap: wrap; }
+        .nota { font-size: .85rem; margin: .8rem 0 0; }
+        .nota code { color: var(--text); background: var(--border); padding: .1rem .4rem; border-radius: 4px; }
 
         .contacto { text-align: center; padding: 4rem 0 5rem; border-top: 1px solid var(--border); }
         .contacto p { color: var(--muted); }
@@ -92,7 +94,7 @@
 
     <section id="proyectos">
         <h2>Proyectos</h2>
-        <p class="sub">Tres proyectos completos que muestran distintas partes de mi stack. Las demos corren en local (XAMPP, Flask y Spring Boot).</p>
+        <p class="sub">Tres proyectos completos que muestran distintas partes de mi stack. Las demos están online en Render (plan gratuito: si nadie las usó en un rato, la primera carga puede tardar alrededor de un minuto).</p>
 
         <div class="proyectos">
             <article class="proyecto p1">
@@ -108,9 +110,10 @@
                     </ul>
                     <div class="tags"><span class="tag">PHP 8</span><span class="tag">MySQL</span><span class="tag">PDO</span><span class="tag">JavaScript</span><span class="tag">Chart.js</span></div>
                     <div class="links">
-                        <a class="btn btn-primary" href="stockpro/" data-demo-local>Ver demo</a>
+                        <a class="btn btn-primary" href="https://stockpro-nicolasgiglio.onrender.com/" target="_blank" rel="noopener">Ver demo</a>
                         <a class="btn" href="https://github.com/NicolasGiglio/stockpro" target="_blank" rel="noopener">Ver código</a>
                     </div>
+                    <p class="nota">Usuario demo: <code>admin@stockpro.test</code> / <code>admin123</code></p>
                 </div>
             </article>
 
@@ -127,7 +130,7 @@
                     </ul>
                     <div class="tags"><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">SQLite</span><span class="tag">pytest</span><span class="tag">JavaScript</span></div>
                     <div class="links">
-                        <a class="btn btn-primary" href="http://127.0.0.1:5000/" title="Requiere ejecutar python run.py" data-demo-local>Ver demo</a>
+                        <a class="btn btn-primary" href="https://finanzas-nicolasgiglio.onrender.com/" target="_blank" rel="noopener">Ver demo</a>
                         <a class="btn" href="https://github.com/NicolasGiglio/finanzas-api" target="_blank" rel="noopener">Ver código</a>
                     </div>
                 </div>
@@ -146,7 +149,8 @@
                     </ul>
                     <div class="tags"><span class="tag">Java 17</span><span class="tag">Spring Boot</span><span class="tag">REST</span><span class="tag">JUnit 5</span><span class="tag">Swagger</span><span class="tag">JavaScript</span></div>
                     <div class="links">
-                        <a class="btn btn-primary" href="http://localhost:8080/" title="Requiere ejecutar iniciar-web.bat" data-demo-local>Ver demo</a>
+                        <a class="btn btn-primary" href="https://bibliotech-nicolasgiglio.onrender.com/" target="_blank" rel="noopener">Ver demo</a>
+                        <a class="btn" href="https://bibliotech-nicolasgiglio.onrender.com/swagger-ui.html" target="_blank" rel="noopener">API (Swagger)</a>
                         <a class="btn" href="https://github.com/NicolasGiglio/bibliotech" target="_blank" rel="noopener">Ver código</a>
                     </div>
                 </div>
@@ -168,10 +172,6 @@
 </div>
 <script>
     document.getElementById('anio').textContent = new Date().getFullYear();
-    // Las demos corren en local: fuera de localhost se ocultan sus botones y queda "Ver código"
-    if (!['localhost', '127.0.0.1'].includes(location.hostname)) {
-        document.querySelectorAll('[data-demo-local]').forEach((a) => a.remove());
-    }
 </script>
 </body>
 </html>
